@@ -19,3 +19,5 @@ Data of different products sold by a retail chain throughout Mexico and through 
 
 ## Files
 In this repository, you will find 3 screenshots of the Excel and the Excel itself.
+
+![Dashboard](Dashboard.png)
